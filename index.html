@@ -1,178 +1,549 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="pt-BR">
+
 <head>
+
     <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta 
+        name="viewport" 
+        content="width=device-width, initial-scale=1.0"
+    >
+
     <title>Museu Nacional</title>
 
-    <link rel="stylesheet" href="css/normalize.css">
-    
-    <link rel="stylesheet" href="css/estilo.css">
+    <!-- Bootstrap -->
+    <link 
+        href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" 
+        rel="stylesheet"
+    >
 
-        <!--[if lt IE 9]>
-        <script src="https://cdnjs.cloudflare.com/ajax/libs/html5shiv/3.7.3/html5shiv.min.js"></script>
-        <![endif]-->
+    <!-- CSS -->
+    <link 
+        rel="stylesheet" 
+        href="css/estilo.css"
+    >
 
 </head>
+
+
 <body>
 
-    <div id="container"> <!-- Inicio Container -->
-        <header>
-            <div id="logo">
-                <h1><a href="">Museu Nacional</a></h1>
-            </div>
+    <div class="container">
 
-            <nav>
-            <ul>
-                <li><a href="">Home</a></li>
-                <li><a href="">Exposições</a></li>
-                <li><a href="">Pesquisa</a></li>
-                <li><a href="">Acervo</a></li>
-                <li><a href="">Vídeos</a></li>
-                <li><a href="">Fotos</a></li>
-                 <li><a href="">Contato</a></li>
-            </ul>
+
+        <!-- ==================== HEADER ==================== -->
+
+        <header>
+
+            <nav class="navbar navbar-expand-lg navbar-dark bg-dark fixed-top">
+
+                <div class="container">
+
+                    <a class="navbar-brand" href="#">
+                        Museu Nacional
+                    </a>
+
+
+                    <button 
+                        class="navbar-toggler" 
+                        type="button" 
+                        data-bs-toggle="collapse"
+                        data-bs-target="#menuPrincipal"
+                        aria-controls="menuPrincipal"
+                        aria-expanded="false"
+                        aria-label="Abrir menu"
+                    >
+
+                        <span class="navbar-toggler-icon"></span>
+
+                    </button>
+
+
+                    <div 
+                        class="collapse navbar-collapse" 
+                        id="menuPrincipal"
+                    >
+
+                        <ul class="navbar-nav ms-auto">
+
+                            <li class="nav-item">
+                                <a class="nav-link active" href="#">
+                                    Home
+                                </a>
+                            </li>
+
+                            <li class="nav-item">
+                                <a class="nav-link" href="#exposicoes">
+                                    Exposições
+                                </a>
+                            </li>
+
+                            <li class="nav-item">
+                                <a class="nav-link" href="#">
+                                    Pesquisa
+                                </a>
+                            </li>
+
+                            <li class="nav-item">
+                                <a class="nav-link" href="#">
+                                    Acervo
+                                </a>
+                            </li>
+
+                            <li class="nav-item">
+                                <a class="nav-link" href="#video">
+                                    Vídeos
+                                </a>
+                            </li>
+
+                            <li class="nav-item">
+                                <a class="nav-link" href="#galeria">
+                                    Fotos
+                                </a>
+                            </li>
+
+                            <li class="nav-item">
+                                <a class="nav-link" href="#visita">
+                                    Contato
+                                </a>
+                            </li>
+
+                        </ul>
+
+                    </div>
+
+                </div>
+
             </nav>
 
         </header>
 
-        <main class="principal">
 
-            <div id="conteudo">
-                <section id="capa">
-                    <img src="img/museu.png" >
-                </section>
+        <!-- ==================== MAIN ==================== -->
+    <div class="row">
 
-                <section id="postagens">
+    <main class="col-12 col-lg-8">
 
-                    <article id="video">
-                        <h3>Vídeo: Conheça o museu</h3>
-                        <iframe width="310" height="170" src="https://www.youtube.com/embed/Pv_L7LK6lOU?si=I1NtsFMrtK_exEv9" 
-                        title="YouTube video player" frameborder="0" 
-                        allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
-                         referrerpolicy="strict-origin-when-cross-origin" allowfullscreen>
+    <div id="conteudo">
+
+        <!-- Capa -->
+
+       <section id="capa" class="mb-5">
+            <img 
+                src="img/museu.png" 
+                class="img-fluid"
+                alt="Museu Nacional"
+            >
+
+        </section>
+
+
+        <!-- Exposições -->
+
+        <article id="exposicoes" class="mb-5">
+
+            <h2 class="mb-4">
+                Exposições
+            </h2>
+
+            <div class="row g-4">
+
+                <!-- Card 1 -->
+
+                <div class="col-12 col-md-6 col-lg-3">
+
+                    <div class="card h-100">
+
+                        <img 
+                            src="img/imagem1.jpg" 
+                            class="card-img-top"
+                            alt="Exposição sobre insetos"
+                        >
+
+                        <div class="card-body d-flex flex-column">
+
+                            <h5 class="card-title">
+                                Os assustadores insetos
+                            </h5>
+
+                            <p class="card-text">
+                                Conheça a diversidade e a importância dos insetos.
+                            </p>
+
+                            <a href="#" class="btn btn-outline-success mt-auto">
+                                Saiba mais
+                            </a>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+
+                <!-- Card 2 -->
+
+                <div class="col-12 col-md-6 col-lg-3">
+
+                    <div class="card h-100">
+
+                        <img 
+                            src="img/imagem2.jpeg" 
+                            class="card-img-top"
+                            alt="Crânio de Luzia"
+                        >
+
+                        <div class="card-body d-flex flex-column">
+
+                            <h5 class="card-title">
+                                O crânio de Luzia
+                            </h5>
+
+                            <p class="card-text">
+                                Conheça a história de Luzia, uma das mais antigas
+                                habitantes conhecidas do Brasil.
+                            </p>
+
+                            <a href="#" class="btn btn-outline-success mt-auto">
+                                Saiba mais
+                            </a>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+
+                <!-- Card 3 -->
+
+                <div class="col-12 col-md-6 col-lg-3">
+                    <div class="card h-100">
+
+                        <img 
+                            src="img/imagem3.jpeg" 
+                            class="card-img-top"
+                            alt="Preguiça gigante"
+                        >
+
+                        <div class="card-body d-flex flex-column">
+
+                            <h5 class="card-title">
+                                Preguiça gigante
+                            </h5>
+
+                            <p class="card-text">
+                                Descubra mais sobre a fauna pré-histórica brasileira.
+                            </p>
+
+                            <a href="#" class="btn btn-outline-success mt-auto">
+                                Saiba mais
+                            </a>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+
+                <!-- Card 4 -->
+
+                   <div class="col-12 col-md-6 col-lg-3">
+                    <div class="card h-100">
+
+                        <img 
+                            src="img/imagem4.jpeg" 
+                            class="card-img-top"
+                            alt="Plantas do Brasil Central"
+                        >
+
+                        <div class="card-body d-flex flex-column">
+
+                            <h5 class="card-title">
+                                Plantas do Brasil Central
+                            </h5>
+
+                            <p class="card-text">
+                                Explore a diversidade da flora brasileira.
+                            </p>
+
+                            <a href="#" class="btn btn-outline-success mt-auto">
+                                Saiba mais
+                            </a>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </article>
+
+        <section id="midia" class="row g-4 mb-5">
+
+                <article id="video" class="col-12 col-lg-6">
+
+                    <h3>
+                        Vídeo
+                    </h3>
+
+                    <div class="ratio ratio-16x9">
+                        <iframe 
+                            src="https://www.youtube.com/embed/67PRukY831U?si=ujUSpwzIGfr3N8kN"
+                            title="Vídeo sobre o Museu Nacional"
+                            allowfullscreen>
                         </iframe>
-                    </article>
+                    </div>
 
-                    <article id="mapa">
-                        <h3>Mapa: Encontre o museu</h3>
-                        <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3675.206311821341!2d-43.22910382468973!3d-22.9057599792558!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x997e58a085b7af%3A0x4d11e9a933d38ce3!2sMuseu%20Nacional%20-%20UFRJ!5e0!3m2!1spt-BR!2sbr!4v1780409656569!5m2!1spt-BR!2sbr" 
-                        width="310" height="170" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade">
+                </article>
+
+
+                <article id="mapa" class="col-12 col-lg-6">
+
+                    <h3>
+                        Localização
+                    </h3>
+
+                    <div class="ratio ratio-16x9">
+
+                        <iframe 
+                            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3675.2063112591054!2d-43.2265289!3d-22.90576!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x997e58a085b7af%3A0x4d11e9a933d38ce3!2sMuseu%20Nacional%20-%20UFRJ!5e0!3m2!1spt-BR!2sbr!4v1785022109567!5m2!1spt-BR!2sbr"
+                            title="Localização do Museu Nacional"
+                            allowfullscreen
+                            loading="lazy">
                         </iframe>
+
+                    </div>
+
                     </article>
 
-                    <article id="exposicoes">
-                        <h3>Exposições</h3>
-                        <ul>
-                            <li>
-                                <a href="">Os assustadores insetos</a>
-                            </li>
-                            <li>
-                                <a href="">O crânio de Luzia, a mulher mais antiga do Brasil</a>
-                            </li>
-                            <li>
-                                <a href="">Preguiça gigante e tigre-dentes-de-sabre</a>
-                            </li>
-                            <li>
-                                <a href="">Plantas do Brasil Central</a>
-                            </li>
-                             <li>
-                                <a href="">Teresa Cristina: A Imperatriz Arqueóloga</a>
-                            </li>
-                             <li>
-                                <a href="">Arte Com Dinossaruos - Paleoarte</a>
-                            </li>
-                             <li>
-                                <a href=""> <strong>Veja todos (65)</strong></a>
-                            </li>
-                        </ul>
-                    </article>
+            </section>
 
-                    <article id="historia">
-                        <h3>200 ANOS DE HISTÓRIA</h3>
-                        <p>
-                            O Museu Nacional é uma instituição científica surgida no Brasil, em 1818,
-                            e possui departamentos relacionados a diferentes áreas do conhecimento, 
-                            tais como antropologia, geologia, botânica, mineralogia etc. Surgido durante
-                            o Período Joanino, o museu foi sempre uma referência na produção de conhecimento
-                            e um local de acesso à cultura. Em junho de 2018, o Museu Nacional 
-                            completou 200 anos de existência.
-                        </p>
-                        <a href=""><strong>Leia mais</strong></a>
-                    </article>
 
-                </section>
+        <!-- História -->
 
-            </main>
+        <article id="historia" class="mt-5">
 
-            <aside>
-                <section id="depoimento">
-                    <img src="img/depoimento.png">
-                </section>
+            <h3 class="mb-3">
+                200 ANOS DE HISTÓRIA
+            </h3>
 
-                <section id="visita">
-                    <h4 >Faça uma visita</h4>
-                    <form>
-                        <fieldset>
-                            <legend>Selecione uma data</legend>
-                            
-                            <label for="data">Data</label>
-                            <input class="campo" type="text" id="data" value="dd/mm/aaaa">
+            <p>
+                O Museu Nacional é uma instituição científica surgida no Brasil, em 1818,
+                e possui departamentos relacionados a diferentes áreas do conhecimento, 
+                tais como antropologia, geologia, botânica, mineralogia etc. Surgido durante
+                o Período Joanino, o museu foi sempre uma referência na produção de conhecimento
+                e um local de acesso à cultura. Em junho de 2018, o Museu Nacional 
+                completou 200 anos de existência.
+            </p>
 
-                            <label for="qtd">Qtd pessoas</label>
-                            <input class="campo" style="width: 30px;" type="text" id="qtd" value="1">
-                            
-                        </fieldset>
+            <a href="#">
+                <strong>Leia mais</strong>
+            </a>
 
-                        <input class="botao" type="submit" value="Verificar disponibilidade">
-                    </form>
-                </section>
+        </article>
+
+    </div>
+
+</main>
+
+        <!-- ==================== ASIDE ==================== -->
+
+        <aside class="col-12 col-lg-4">
+
+
+            <!-- Depoimento -->
+
+            <section id="depoimento">
+
+                <img 
+                    src="img/depoimento.png"
+                    alt="Depoimento sobre o Museu Nacional"
+                >
+
+            </section>
+
+
+            <!-- Visita -->
+
+            <section id="visita">
+
+                <h4>
+                    Faça uma visita
+                </h4>
+
+                <form>
+                    <div class="mb-3">
+                        <label for="data" class="form-label">
+                            Data
+                        </label>
+
+                        <input 
+                            type="date" 
+                            class="form-control" 
+                            id="data"
+                        >
+                    </div>
+
+
+                    <div class="mb-3">
+                        <label for="qtd" class="form-label">
+                            Quantidade de pessoas
+                        </label>
+
+                        <input 
+                            type="number" 
+                            class="form-control" 
+                            id="qtd"
+                            min="1"
+                            value="1"
+                        >
+                    </div>
+
+
+                    <button 
+                        type="submit" 
+                        class="btn btn-success w-100"
+                    >
+                        Verificar disponibilidade
+                    </button>
+
+                </form>
+
+            </section>
+
+           <!-- Galeria -->
 
                 <section id="galeria">
-                    <h4>Galeria de fotos</h4>
-                    
-                        <a href="">
-                            <img src="img/imagem1.jpg" height="93" width="93">
-                        </a>
 
-                        <a href="">
-                            <img src="img/imagem2.jpg" height="93" width="93">
-                        </a>
+                    <h4 class="mb-3">
+                        Galeria
+                    </h4>
 
-                        <a href="">
-                            <img src="img/imagem3.jpg" height="93" width="93">
-                        </a>
+                    <div class="row g-3">
 
-                        <a href="">
-                            <img src="img/imagem4.jpg" height="93" width="93">
-                        </a>
-                
-                        
+                        <div class="col-6">
+
+                            <a href="#">
+                                <img 
+                                    src="img/1.jpg" 
+                                    class="img-fluid"
+                                    alt="Exposição do Museu Nacional"
+                                >
+                            </a>
+
+                        </div>
+
+
+                        <div class="col-6">
+
+                            <a href="#">
+                                <img 
+                                    src="img/2.jpg" 
+                                    class="img-fluid"
+                                    alt="Crânio de Luzia"
+                                >
+                            </a>
+
+                        </div>
+
+
+                        <div class="col-6">
+
+                            <a href="#">
+                                <img 
+                                    src="img/3.jpg" 
+                                    class="img-fluid"
+                                    alt="Preguiça gigante"
+                                >
+                            </a>
+
+                        </div>
+
+
+                        <div class="col-6">
+
+                            <a href="#">
+                                <img 
+                                    src="img/4.jpg" 
+                                    class="img-fluid"
+                                    alt="Plantas do Brasil Central"
+                                >
+                            </a>
+
+                        </div>
+
+                    </div>
 
                 </section>
 
-            </aside>
+             </div>
 
-            <footer>
-                <p>
-                    <a href="">Home</a>
-                    <a href="">Exposições</a>
-                    <a href="">Pesquisa</a>
-                    <a href="">Acervo</a>
-                    <a href="">Vídeos</a>
-                    <a href="">Fotos</a>
-                    <a href="">Contato</a>
-                </p>
-                <p>
-                   2019 - <a href="">Museu Nacional</a> - Todos os direitos reservados.
-                </p>
+        <!-- ==================== FOOTER ==================== -->
 
-            </footer>
+        <footer>
 
-        </div>
-       
-    </div><!-- Fim Container -->
+            <p>
 
-    
+                <a href="#">
+                    Home
+                </a>
+
+                <a href="#exposicoes">
+                    Exposições
+                </a>
+
+                <a href="#">
+                    Pesquisa
+                </a>
+
+                <a href="#">
+                    Acervo
+                </a>
+
+                <a href="#video">
+                    Vídeos
+                </a>
+
+                <a href="#galeria">
+                    Fotos
+                </a>
+
+                <a href="#visita">
+                    Contato
+                </a>
+
+            </p>
+
+
+            <p>
+                2019 -
+                <a href="#">
+                    Museu Nacional
+                </a>
+                - Todos os direitos reservados.
+            </p>
+
+        </footer>
+
+    </div>
+
+    <!-- Bootstrap JavaScript -->
+
+    <script 
+        src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js">
+    </script>
+
+
+    <!-- JavaScript do projeto -->
+
+    <script src="js/script.js"></script>
+
+
 </body>
+
 </html>

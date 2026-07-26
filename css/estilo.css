@@ -1,202 +1,205 @@
 body {
-    background: #f4f2ec url(../img/fundo.png) repeat-x;
-    font: 12px "Lucida grande", "Lucida Sans Unicodde", Arial, sans-serif;
+    background: #f4f2ec;
+    font: 12px "Lucida Grande", "Lucida Sans Unicode", Arial, sans-serif;
+    padding-top: 70px;
 }
 
 
-#postagens{
-    display:grid;
-    grid-template-columns: 1fr 1fr;
-    gap:20px;
+/* ==================== LAYOUT PRINCIPAL ==================== */
+
+#conteudo {
+    padding: 0 15px;
 }
 
-#galeria{
-    display:grid;
-    grid-template-columns: repeat(2,1fr);
-    gap:10px;
+/* ==================== NAVEGAÇÃO ==================== */
+
+.navbar {
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.2);
 }
 
-#galeria h4{
-    grid-column: span 2;
+.navbar-brand {
+    font-weight: bold;
+    font-size: 1.4rem;
 }
 
-
-#container{
-    width:1080px;
-    margin:0 auto;
-
-    display:grid;
-
-   grid-template-columns:2fr 1fr;
-
-    grid-template-areas:
-        "header header"
-        "main aside"
-        "footer footer";
+.nav-link {
+    transition: 0.3s;
 }
 
-header{
-    grid-area: header;
-}
-
-main{
-    grid-area:main;
-}
-
-aside{
-    grid-area:aside;
-}
-
-footer{
-    grid-area:footer;
+.nav-link:hover {
+    color: #f5f5f5 !important;
 }
 
 
-a:link, a:active, a:visited{
+/* ==================== LINKS ==================== */
+
+a:link,
+a:active,
+a:visited {
     color: #af670a;
     text-decoration: none;
 }
 
-a:hover{
+a:hover {
     color: #227115;
 }
 
-/*logo */
 
+/* ==================== LOGO ==================== */
 
-
-#logo a{
-background: url(../img/logo.png) no-repeat;
-width: 248px;
-height: 21px;
-text-indent: -9999px;
-display: block;  
-}
-
-/* Barra de Navegação */
-
-header{
-    display:flex;
-    justify-content:space-between;
-    align-items:center;
-}
-
-nav ul{
-    display: flex;
-    gap: 25px;
-    list-style: none;
-    margin: 20px;
-}
-
-
-
-nav ul li a:link{
+#logo a {
+    
+    width: 248px;
+    height: 21px;
+    text-indent: -9999px;
     display: block;
-    padding-bottom: 3px;
-    text-transform: uppercase;
 }
 
-nav ul li a:hover{
-    border-bottom: 1px solid #535858;
-}
 
-/* Principal */
+/* ==================== CONTEÚDO ==================== */
 
-
-
-section#visita{
-    background: #cdc8b1;
-    padding: 10px 27px 27px 27px;
-    margin-top: 10px;
-}
-
-section#galeria{
-    padding: 0 27px 0 27px;
-}
-
-section#galeria a {
+#postagens {
     display: block;
-    background: url(../img/fundo-foto.png) no-repeat;
-    padding: 17px 15px 17px 15px;
-    margin: 0;
-}
-
-section#galeria img{
-    margin-left: 2px;
-    margin-top: 3px;
-}
-
-article#video,
-article#mapa,
-article#exposicoes,
-article#historia{
-    width: 100%;
-    margin: 0;
 }
 
 
-h3{
+/* ==================== TÍTULOS ==================== */
+
+h3 {
     color: #227115;
-    font-size: 1.0em;
+    font-size: 1em;
     margin-bottom: 15px;
     text-transform: uppercase;
 }
 
-h4{
+h4 {
     color: #86521a;
     text-transform: uppercase;
     padding-bottom: 3px;
     margin-bottom: 0;
 }
 
-aside{
+#exposicoes h2 {
+    color: #227115;
+    font-weight: 600;
+}
+
+
+/* ==================== EXPOSIÇÕES ==================== */
+
+#exposicoes .card-img-top {
+    height: 180px;
+    object-fit: cover;
+}
+
+#exposicoes .card {
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+#exposicoes .card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.2);
+}
+
+/* ==================== HISTÓRIA ==================== */
+
+#historia {
+    padding: 30px;
+    background: #ebe7dd;
+    border-left: 5px solid #227115;
+}
+
+#historia p {
+    line-height: 1.7;
+}
+
+
+/* ==================== ASIDE ==================== */
+
+aside {
     background: #ebe7dd;
     padding-bottom: 30px;
 }
 
+/* ==================== DEPOIMENTO ==================== */
 
-
-/*Formulários */
-
-input{
-    height: 20px;
-    width: 80px;
-    background:  #fff;
-    border: none;
-    font-size: 1em;
+#depoimento {
+    margin-bottom: 20px;
 }
 
-input.campo{
-    border: 1px solid #ada484;
-}
-
-input.botao{
-    background: #9b9271;
-    color: white;
+#depoimento img {
     width: 100%;
-    height: 40px;
-    font-size: 1.2em;
+    height: auto;
+    display: block;
 }
 
-fieldset{
-    display:flex;
-    flex-direction:column;
+
+/* ==================== VISITA ==================== */
+
+section#visita {
+    background: #cdc8b1;
+    padding: 10px 27px 27px 27px;
+    margin-top: 10px;
 }
 
-legend{
-    display: none;
+
+
+/* ==================== GALERIA ==================== */
+
+#galeria {
+    padding: 20px 27px 0 27px;
 }
 
-/* Rodapé */
+#galeria h4 {
+    margin-bottom: 15px;
+}
 
-footer{
-  
+section#galeria a {
+    display: block;
+    background: url(../img/fundo-foto.png) no-repeat;
+    background-size: 100% 100%;
+    padding: 10px;
+    margin: 0;
+}
+
+section#galeria img {
+    width: 100%;
+    height: 120px;
+    object-fit: cover;
+    display: block;
+}
+
+/* ==================== RODAPÉ ==================== */
+
+footer {
     padding: 20px 0 30px 0;
     text-align: center;
     background: url(../img/fundo-rodape.png) no-repeat center top;
     margin-top: 20px;
 }
 
-footer>p a{
+footer > p a {
     padding: 2px 10px;
+}
+
+/* ==================== VÍDEO E MAPA ==================== */
+
+#video iframe,
+#mapa iframe {
+    
+    border-radius: 8px;
+}
+
+#video .ratio,
+#mapa .ratio {
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+    border-radius: 8px;
+    overflow: hidden;
+}
+/* Espaçamento dos títulos */
+
+#video h3,
+#mapa h3 {
+    margin-bottom: 15px;
 }
