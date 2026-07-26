@@ -1,10 +1,11 @@
 # Museu Nacional
 
-Projeto criado durante meus estudos de HTML e CSS.
+Projeto desenvolvido durante meus estudos de desenvolvimento web.
 
 ### Tecnologias
-- HTML5
-- CSS3
 
-### Status
-✅ Projeto concluído.
+* HTML5
+* CSS3
+* Bootstrap 5
+
+
