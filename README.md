@@ -1,4 +1,4 @@
-# Museu Nacional
+ Museu Nacional
 
 Projeto de site fictício do Museu Nacional que desenvolvi durante meus estudos de desenvolvimento web.
 
@@ -6,7 +6,8 @@ Comecei praticando a estrutura da página, o menu, os cards de exposições, a g
 
 É um projeto de estudos, sem agendamento real.
 
-## Tecnologias
+
+ Tecnologias
 
 - HTML5
 - CSS3
