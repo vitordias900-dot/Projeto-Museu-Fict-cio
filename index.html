@@ -10,6 +10,8 @@
         content="width=device-width, initial-scale=1.0"
     >
 
+    <meta name="description" content="Museu Nacional: exposições, história, galeria e informações para planejar sua visita.">
+    <link rel="icon" href="img/logo.png">
     <title>Museu Nacional</title>
 
     <!-- Bootstrap -->
@@ -137,8 +139,17 @@
                 <img 
                 src="img/museu.png" 
                 class="img-fluid w-100"
-                alt="Museu Nacional"
+                alt="Fachada do Museu Nacional"
                  >
+                <div class="capa-texto">
+                    <span class="capa-etiqueta">História, ciência e cultura</span>
+                    <h1>Descubra o Museu Nacional</h1>
+                    <p>Explore exposições, conheça mais de 200 anos de história e planeje sua visita.</p>
+                    <div class="capa-acoes">
+                        <a href="#exposicoes" class="btn btn-light">Ver exposições</a>
+                        <a href="#visita" class="btn btn-outline-light">Planejar visita</a>
+                    </div>
+                </div>
 
         </section>
 
@@ -161,7 +172,7 @@
 
                         <img 
                             src="img/imagem1.jpg" 
-                            class="card-img-top"
+                            class="card-img-top" loading="lazy"
                             alt="Exposição sobre insetos"
                         >
 
@@ -175,7 +186,7 @@
                                 Conheça a diversidade e a importância dos insetos.
                             </p>
 
-                            <a href="#" class="btn btn-outline-success mt-auto">
+                            <a href="#galeria" class="btn btn-outline-success mt-auto">
                                 Saiba mais
                             </a>
 
@@ -194,7 +205,7 @@
 
                         <img 
                             src="img/imagem2.jpeg" 
-                            class="card-img-top"
+                            class="card-img-top" loading="lazy"
                             alt="Crânio de Luzia"
                         >
 
@@ -209,7 +220,7 @@
                                 habitantes conhecidas do Brasil.
                             </p>
 
-                            <a href="#" class="btn btn-outline-success mt-auto">
+                            <a href="#galeria" class="btn btn-outline-success mt-auto">
                                 Saiba mais
                             </a>
 
@@ -227,7 +238,7 @@
 
                         <img 
                             src="img/imagem3.jpeg" 
-                            class="card-img-top"
+                            class="card-img-top" loading="lazy"
                             alt="Preguiça gigante"
                         >
 
@@ -241,7 +252,7 @@
                                 Descubra mais sobre a fauna pré-histórica brasileira.
                             </p>
 
-                            <a href="#" class="btn btn-outline-success mt-auto">
+                            <a href="#galeria" class="btn btn-outline-success mt-auto">
                                 Saiba mais
                             </a>
 
@@ -259,7 +270,7 @@
 
                         <img 
                             src="img/imagem4.jpeg" 
-                            class="card-img-top"
+                            class="card-img-top" loading="lazy"
                             alt="Plantas do Brasil Central"
                         >
 
@@ -273,7 +284,7 @@
                                 Explore a diversidade da flora brasileira.
                             </p>
 
-                            <a href="#" class="btn btn-outline-success mt-auto">
+                            <a href="#galeria" class="btn btn-outline-success mt-auto">
                                 Saiba mais
                             </a>
 
@@ -297,8 +308,11 @@
 
                     <div class="ratio ratio-16x9">
                         <iframe 
-                            src="https://www.youtube.com/embed/67PRukY831U?si=ujUSpwzIGfr3N8kN"
-                            title="Vídeo sobre o Museu Nacional"
+                            src="https://www.youtube-nocookie.com/embed/5zwtSnZGfLI?autoplay=1&mute=1&playsinline=1&rel=0"
+                            title="Reconstrução do Museu Nacional (2018 - 2026)"
+                            loading="lazy"
+                            referrerpolicy="strict-origin-when-cross-origin"
+                            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
                             allowfullscreen>
                         </iframe>
                     </div>
@@ -345,8 +359,8 @@
                 completou 200 anos de existência.
             </p>
 
-            <a href="#">
-                <strong>Leia mais</strong>
+            <a href="#visita">
+                <strong>Planeje sua visita</strong>
             </a>
 
         </article>
@@ -380,7 +394,7 @@
                     Faça uma visita
                 </h4>
 
-                <form>
+                <form id="form-visita">
                     <div class="mb-3">
                         <label for="data" class="form-label">
                             Data
@@ -390,6 +404,7 @@
                             type="date" 
                             class="form-control" 
                             id="data"
+                            required
                         >
                     </div>
 
@@ -405,6 +420,8 @@
                             id="qtd"
                             min="1"
                             value="1"
+                            max="50"
+                            required
                         >
                     </div>
 
@@ -416,6 +433,7 @@
                         Verificar disponibilidade
                     </button>
 
+                <p id="visita-feedback" class="visita-feedback" aria-live="polite"></p>
                 </form>
 
             </section>
@@ -432,52 +450,52 @@
 
                         <div class="col-6">
 
-                            <a href="#">
+                            <button type="button" class="galeria-item" data-bs-toggle="modal" data-bs-target="#modal-galeria" data-imagem="img/1.jpg" aria-label="Ampliar foto 1 da galeria">
                                 <img 
                                     src="img/1.jpg" 
-                                    class="img-fluid"
+                                    class="img-fluid" loading="lazy"
                                     alt="Exposição do Museu Nacional"
                                 >
-                            </a>
+                            </button>
 
                         </div>
 
 
                         <div class="col-6">
 
-                            <a href="#">
+                            <button type="button" class="galeria-item" data-bs-toggle="modal" data-bs-target="#modal-galeria" data-imagem="img/2.jpg" aria-label="Ampliar foto 2 da galeria">
                                 <img 
                                     src="img/2.jpg" 
-                                    class="img-fluid"
+                                    class="img-fluid" loading="lazy"
                                     alt="Crânio de Luzia"
                                 >
-                            </a>
+                            </button>
 
                         </div>
 
 
                         <div class="col-6">
 
-                            <a href="#">
+                            <button type="button" class="galeria-item" data-bs-toggle="modal" data-bs-target="#modal-galeria" data-imagem="img/3.jpg" aria-label="Ampliar foto 3 da galeria">
                                 <img 
                                     src="img/3.jpg" 
-                                    class="img-fluid"
+                                    class="img-fluid" loading="lazy"
                                     alt="Preguiça gigante"
                                 >
-                            </a>
+                            </button>
 
                         </div>
 
 
                         <div class="col-6">
 
-                            <a href="#">
+                            <button type="button" class="galeria-item" data-bs-toggle="modal" data-bs-target="#modal-galeria" data-imagem="img/4.jpg" aria-label="Ampliar foto 4 da galeria">
                                 <img 
                                     src="img/4.jpg" 
-                                    class="img-fluid"
+                                    class="img-fluid" loading="lazy"
                                     alt="Plantas do Brasil Central"
                                 >
-                            </a>
+                            </button>
 
                         </div>
 
@@ -485,7 +503,9 @@
 
                 </section>
 
-             </div>
+        </aside>
+
+    </div>
 
         <!-- ==================== FOOTER ==================== -->
 
@@ -501,11 +521,11 @@
                     Exposições
                 </a>
 
-                <a href="#">
+                <a href="#historia">
                     Pesquisa
                 </a>
 
-                <a href="#">
+                <a href="#exposicoes">
                     Acervo
                 </a>
 
@@ -524,11 +544,26 @@
             </p>
 
             <p>
-                Copyright © 2026 Museu Nacional
+                Copyright © <span id="ano-atual">2026</span> Museu Nacional
             </p>
 
         </footer>
 
+    </div>
+
+
+    <div class="modal fade" id="modal-galeria" tabindex="-1" aria-labelledby="modal-galeria-titulo" aria-hidden="true">
+        <div class="modal-dialog modal-dialog-centered modal-lg">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h2 class="modal-title fs-5" id="modal-galeria-titulo">Galeria do Museu Nacional</h2>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Fechar"></button>
+                </div>
+                <div class="modal-body">
+                    <img id="imagem-ampliada" class="img-fluid w-100" src="img/1.jpg" alt="Foto ampliada da galeria do Museu Nacional">
+                </div>
+            </div>
+        </div>
     </div>
 
     <!-- Bootstrap JavaScript -->
