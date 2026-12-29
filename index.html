@@ -73,43 +73,43 @@
                         <ul class="navbar-nav ms-auto">
 
                             <li class="nav-item">
-                                <a class="nav-link active" href="#">
+                                <a class="nav-link" href="#capa" data-secao="home">
                                     Home
                                 </a>
                             </li>
 
                             <li class="nav-item">
-                                <a class="nav-link" href="#exposicoes">
+                                <a class="nav-link" href="#exposicoes" data-secao="exposicoes">
                                     Exposições
                                 </a>
                             </li>
 
                             <li class="nav-item">
-                                <a class="nav-link" href="#">
+                                <a class="nav-link" href="#historia">
                                     Pesquisa
                                 </a>
                             </li>
 
                             <li class="nav-item">
-                                <a class="nav-link" href="#">
+                                <a class="nav-link" href="#galeria">
                                     Acervo
                                 </a>
                             </li>
 
                             <li class="nav-item">
-                                <a class="nav-link" href="#video">
+                                <a class="nav-link" href="#video" data-secao="video">
                                     Vídeos
                                 </a>
                             </li>
 
                             <li class="nav-item">
-                                <a class="nav-link" href="#galeria">
+                                <a class="nav-link" href="#galeria" data-secao="galeria">
                                     Fotos
                                 </a>
                             </li>
 
                             <li class="nav-item">
-                                <a class="nav-link" href="#visita">
+                                <a class="nav-link" href="#visita" data-secao="visita">
                                     Contato
                                 </a>
                             </li>
@@ -306,15 +306,13 @@
                         Vídeo
                     </h3>
 
-                    <div class="ratio ratio-16x9">
-                        <iframe 
-                            src="https://www.youtube-nocookie.com/embed/5zwtSnZGfLI?autoplay=1&mute=1&playsinline=1&rel=0"
-                            title="Reconstrução do Museu Nacional (2018 - 2026)"
-                            loading="lazy"
-                            referrerpolicy="strict-origin-when-cross-origin"
-                            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
-                            allowfullscreen>
-                        </iframe>
+                    <div class="ratio ratio-16x9 video-box">
+                        <div id="youtube-player"></div>
+                        <a id="youtube-fallback" class="video-fallback" href="https://www.youtube.com/watch?v=5zwtSnZGfLI" target="_blank" rel="noopener" hidden>
+                            <img src="https://i.ytimg.com/vi/5zwtSnZGfLI/hqdefault.jpg" alt="Capa do vídeo Reconstrução do Museu Nacional (2018 - 2026)">
+                            <span class="video-play" aria-hidden="true">▶</span>
+                            <span class="video-texto">Assistir no YouTube</span>
+                        </a>
                     </div>
 
                 </article>
@@ -513,7 +511,7 @@
 
             <p>
 
-                <a href="#">
+                <a href="#capa">
                     Home
                 </a>
 
